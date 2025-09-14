@@ -1,0 +1,23 @@
+{
+  "manifest_version": 1,  
+  "name": "日记插件 (Diary Plugin)",  
+  "version": "2.0.3",  
+  "description": "让麦麦能够回忆和记录每一天的聊天，生成个性化的日记内容", 
+  "author": {  
+    "name": "约瑟夫.k and 何夕",  
+    "url": "https://github.com/Heximiao/diary_plugin.git"  
+  },
+  "license": "MIT",  
+
+  "host_application": {  
+    "min_version": "0.10.0",  
+    "max_version": "0.10.2"   
+  },
+  "homepage_url": "https://github.com/Heximiao/diary_plugin.git",  
+  "repository_url": "https://github.com/Heximiao/diary_plugin.git",  
+  "keywords": ["日记", "记录", "回忆", "QQ空间"],  
+  "categories": ["效率工具", "社交"],  
+
+  "default_locale": "zh-CN",  
+  "locales_path": "_locales"  
+}
